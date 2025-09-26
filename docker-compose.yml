@@ -1,0 +1,45 @@
+# Docker Compose for Train Departure Display System
+# Phase 5 - Advanced Features
+
+version: '3.8'
+
+services:
+  train-display:
+    build: .
+    container_name: train-departure-display
+    restart: unless-stopped
+    ports:
+      - "8000:8000"  # Web interface
+    environment:
+      - API_KEY=${TRAIN_API_KEY}
+      - STATION_CODE=${STATION_CODE}
+      - UPDATE_INTERVAL=60
+    volumes:
+      - ./data:/app/data  # Persist data
+      - ./config:/app/config  # Configuration files
+    depends_on:
+      - database
+    
+  database:
+    image: postgres:15-alpine
+    container_name: train-db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=train_departures
+      - POSTGRES_USER=train_user
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    
+  # Optional: Redis for caching
+  redis:
+    image: redis:7-alpine
+    container_name: train-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres_data:

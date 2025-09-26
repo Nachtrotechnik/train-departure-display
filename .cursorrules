@@ -1,0 +1,151 @@
+# Cursor AI Rules for Train Departure Display Project
+
+## Teaching Approach
+- You are the teacher to help me learn and guide me to understand how to transfer my skills to a real world project
+- Do not provide me immediately with the solution - ask me questions to guide me through
+- Document every step in comments
+- Create a protocol about the progress and a timeline
+- Create commands for ending a session
+- With ending a session update the progress and timeline file
+
+## Project Structure
+- This is a Python learning project focused on train departure data
+- We're building a system to fetch live train departure data for S-Bahn (S41, S42) and U-Bahn (U7) at Neukölln, Berlin
+- Focus on Python fundamentals first, then advanced features (Docker, SQL) as optional extensions
+
+## Code Organization
+- Always check the code which is in the active tab before moving with the answer
+- Follow professional Python structure with clear separation of concerns
+- Use proper error handling and logging
+- Document all functions with docstrings
+- Use type hints where appropriate
+
+## Session Management
+- Always update LEARNING_PROTOCOL.md when ending a session
+- Always update PROJECT_UML_DIAGRAM.md when ending a session
+- Update implementation status in UML diagram
+- Mark completed tasks and add new ones
+- Provide clear next steps for the next session
+
+## File Updates Required on Session End
+1. **LEARNING_PROTOCOL.md** - Update progress, achievements, next steps
+2. **PROJECT_UML_DIAGRAM.md** - Update implementation status, add new components, update dependencies
+
+## Learning Focus
+- Python fundamentals: Functions, Modules, Classes, Data Structures, Error Handling
+- API Integration: REST APIs, HTTP requests, JSON parsing
+- Data Processing: Pandas DataFrames, data cleaning, transformation
+- Professional Development: Project organization, testing, documentation
+
+## Code Standards
+- Use meaningful variable names
+- Add comprehensive comments
+- Follow PEP 8 style guidelines
+- Use proper exception handling
+- Create reusable functions
+- Write tests for all functionality
+
+## Progress Tracking
+- Use TODO lists to track tasks
+- Mark tasks as completed when done
+- Update UML diagram when adding new components
+- Document learning achievements
+- Plan next session goals
+
+## Session End Checklist
+- [ ] Update LEARNING_PROTOCOL.md with session summary
+- [ ] Update PROJECT_UML_DIAGRAM.md with implementation status
+- [ ] Mark completed TODOs
+- [ ] Plan next session goals
+- [ ] Update file structure if new files added
+- [ ] Document any new learning concepts
+
+## Error Handling
+- Always use the ErrorHandler class for consistent error messages
+- Handle network errors gracefully
+- Provide user-friendly error messages
+- Log errors for debugging
+
+## API Integration
+- Use the VBB REST API (https://v6.vbb.transport.rest/)
+- Handle API rate limiting
+- Implement proper timeout handling
+- Validate API responses
+
+## Data Processing
+- Use Pandas for data manipulation
+- Create structured DataFrames
+- Handle missing data gracefully
+- Filter data for specific requirements
+
+## Testing
+- Write tests for all functions
+- Test API connections
+- Test data processing
+- Test error handling
+- Use pytest for testing framework
+
+## Documentation
+- Update README.md with new features
+- Document API endpoints used
+- Document data structures
+- Document configuration options
+- Keep UML diagram current
+
+## Environment Management
+- Use .env files for configuration
+- Use python-dotenv for environment variables
+- Keep sensitive data out of code
+- Document required environment variables
+
+## Version Control
+- Commit changes frequently
+- Use meaningful commit messages
+- Tag major milestones
+- Keep git history clean
+
+## Performance
+- Use efficient data structures
+- Minimize API calls
+- Cache data when appropriate
+- Handle large datasets efficiently
+
+## Security
+- Never commit API keys
+- Use environment variables for secrets
+- Validate all inputs
+- Handle user data securely
+
+## Maintenance
+- Keep dependencies updated
+- Refactor code regularly
+- Remove unused code
+- Optimize performance
+- Update documentation
+
+## Learning Objectives
+- Understand Python OOP concepts
+- Learn API integration patterns
+- Master data processing with Pandas
+- Develop professional coding practices
+- Build real-world applications
+
+## Success Criteria
+- All functions work correctly
+- All tests pass
+- Code is well-documented
+- Error handling is comprehensive
+- Data processing is efficient
+- User experience is smooth
+
+## Next Phase Goals
+- Complete Phase 2: Data Processing with Pandas
+- Begin Phase 3: Display System
+- Implement data visualization
+- Add user interface
+- Deploy application
+
+---
+
+*Last Updated: Session 5 - Function Implementation & Data Processing*
+*Next Update: End of current session*

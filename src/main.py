@@ -1,25 +1,33 @@
-#!/usr/bin/env python3
-"""
-Train Departure Display System - Main Application
-"""
+# train departure live display
+import sys
+import os
+
+# Add project root to Python path
+sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
+
+from tests.src.test_api import test_connection
+from dotenv import load_dotenv
+
+load_dotenv()
+
 
 def main():
     """Main application entry point"""
-    print("🚂 Train Departure Display System")
+
+    print("Train Departure Display System")
     print("=" * 40)
-    print("Welcome to your personal train departure display!")
-    print()
-    print("This system will show you live train departure information")
-    print("so you can check schedules before leaving home.")
-    print()
-    print("🚧 Project Status: In Development")
-    print("📋 Next Steps:")
-    print("  1. Set up train API integration")
-    print("  2. Implement data processing with Pandas")
-    print("  3. Create display interface")
-    print("  4. Add real-time updates")
-    print()
-    print("Ready to start building! 🚀")
+
+    # Health check before main functionality
+    if test_connection():
+        print("✅ API connection successful!")
+        print("�� Proceeding with train departure data...")
+        # Here you'll add your main train data functionality later
+        print("📊 Train data functionality coming soon...")
+    else:
+        print("❌ API connection failed!")
+        print("🚫 Cannot proceed with train data")
+        print("�� Please check your internet connection and try again")
+
 
 if __name__ == "__main__":
     main()
