@@ -19,6 +19,16 @@ python-dotenv>=1.0.0
 # Testing
 pytest>=7.4.0
 
+# Performance monitoring and profiling
+psutil>=5.9.0
+memory-profiler>=0.61.0
+
+# Raspberry Pi specific optimizations
+# Uncomment these for Raspberry Pi deployment:
+# RPi.GPIO>=0.7.1
+# rgbmatrix>=5.0.0
+# Pillow>=9.0.0
+
 # Future Enhancements (Phase 5 - After Core Learning)
 # Uncomment these when ready to expand:
 # docker>=6.1.0

@@ -1,4 +1,34 @@
+# Train Departure Display System - Data Processing Module
+
+"""
+Data Processing Module for Train Departure Display System
+
+This module handles the transformation of raw API data into structured formats
+suitable for display and analysis. It converts nested JSON responses into
+flattened DataFrames and provides filtering capabilities.
+
+Key Functions:
+- flatten_departures(): Converts nested departure data to flat structure
+- create_departures_dataframe(): Creates Pandas DataFrame from raw data
+- filter_target_lines(): Filters departures by specific train lines
+
+Performance Characteristics:
+- flatten_departures(): O(n×m) where n=departures, m=remarks per departure
+- create_departures_dataframe(): O(n×m) - dominated by flatten_departures
+- filter_target_lines(): O(n) where n=number of departures
+
+Dependencies:
+- pandas: Data manipulation and analysis
+- .config: Configuration settings for target lines
+
+Author: Train Departure Display Team
+Version: 1.0.0
+Last Updated: 2024
+"""
+
 import pandas as pd
+
+from src.config import target_lines
 
 
 def flatten_departures(departures_list):
@@ -19,7 +49,7 @@ def flatten_departures(departures_list):
         for remark in departure.get("remarks", []):
             if remark.get("type") == "status":
                 status_remarks.append(remark.get("text"))
-            print(f"Status: {status_remarks}")
+            #print(f"Status: {status_remarks}")
 
         # Create dictionary for this departure
         departure_dict = {
@@ -33,7 +63,7 @@ def flatten_departures(departures_list):
         }
         # Add to flattened data
         flattened_data.append(departure_dict)
-        print(f"Departure dictionary: {departure_dict}")
+        #print(f"Departure dictionary: {departure_dict}")
 
     # Return the flattened data
     return flattened_data
@@ -64,7 +94,7 @@ def create_departures_dataframe(departures_list):
 # If you want to see the DataFrame, you should print it after calling the function in your main workflow.
 
 
-def filter_target_lines(df, target_lines=["S41", "S42", "U7"]):
+def filter_target_lines(df, target_lines=target_lines):
     """
     Filter the DataFrame to include only departures for specific train lines.
 
